@@ -4,7 +4,7 @@ SQL analysis and an interactive dashboard of a courier company's delivery operat
 
 **Live dashboard:** https://mohammadsami-cse.github.io/carrybee-delivery-analysis/
 
-![Dashboard screenshot](docs/dashboard.png)
+![Dashboard screenshot](dashboard.png)
 
 ## The problem
 
@@ -57,12 +57,11 @@ The data is sample data provided for a data analyst assessment. Names and addres
 
 ```
 ├── index.html, app.js, data.js   Interactive dashboard (plain HTML/JavaScript, no libraries)
+├── dashboard.png                 Dashboard screenshot
 ├── sql/
 │   ├── 01_create_and_load.sql    Tables, CSV import and data-quality checks
 │   └── 02_analysis_queries.sql   Queries for the six questions
-├── data/                         The four datasets as CSV
-└── docs/
-    └── dashboard.png             Screenshot
+└── data/                         The four datasets as CSV
 ```
 
 ## How to run
