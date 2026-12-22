@@ -62,8 +62,7 @@ The data is sample data provided for a data analyst assessment. Names and addres
 │   └── 02_analysis_queries.sql   Queries for the six questions
 ├── data/                         The four datasets as CSV
 └── docs/
-    ├── dashboard.png             Screenshot
-    └── presentation.pdf          Presentation slides
+    └── dashboard.png             Screenshot
 ```
 
 ## How to run
